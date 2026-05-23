@@ -1,16 +1,16 @@
-1. Overview of SQL
+## Overview of SQL
 SQL (Structured Query Language) is the standard language used to interact with relational databases.
  It allows users to define database structures, insert, retrieve, and modify data.
 
 ## Relational Structure: Data is stored in tables consisting of rows (records) and columns (attributes).
 
-Key Characteristics:
+# Key Characteristics:
 
 It is a complete database language (supports both definition and manipulation).
 It is easy to use and handles large datasets efficiently.
 It is the most widely used query language in real-world systems.
 
-2. Categories of SQL Commands
+# Categories of SQL Commands
 
 SQL is divided into functional categories:
 
@@ -19,7 +19,7 @@ DML (Data Manipulation Language): Used to modify or manipulate the data within t
 DQL (Data Query Language): Focused on data retrieval (e.g., SELECT).
 DCL (Data Control Language): Used for access control and permissions (e.g., GRANT, REVOKE).
 
-3. Data Definition and Constraints
+# Data Definition and Constraints
 
 DDL commands are used to build the schema and enforce data integrity.
 CREATE TABLE: Used to define a new table.
@@ -39,7 +39,7 @@ NOT NULL:
 UNIQUE: 
 Ensures all values in a column are different.
 
-4. Data Querying (The SELECT Statement)
+# Data Querying (The SELECT Statement)
 The SELECT statement is the most used SQL command for retrieving data.
 
 Key Clauses & Operators:
@@ -60,7 +60,7 @@ BETWEEN:
 IN: 
  Specifies multiple possible values for a column.
 
-5. Set Operations
+# Set Operations
  Set operations combine results from two or more queries. For these to work, both queries must have the same number of columns with compatible data types.
 
 UNION:
@@ -75,7 +75,7 @@ INTERSECT:
 EXCEPT: 
  Returns rows from the first query that are not in the second.
 
-6. Modifying the Database
+# Modifying the Database
 INSERT: 
 Adds new records.
 Example: INSERT INTO Student (StudentID, Name, Age) VALUES (1, 'John', 20);
@@ -92,7 +92,7 @@ Removes records.
 Crucial: 
 Using DELETE FROM TableName; without a WHERE clause removes all records but keeps the table structure intact.
 
-7. Advanced Concepts
+# Advanced Concepts
 Subqueries: 
 A query nested inside another query (e.g., using a SELECT inside a WHERE clause).
 

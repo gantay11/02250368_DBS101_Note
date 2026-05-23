@@ -1,9 +1,10 @@
-del. Below are detailed notes synthesized from the three files.## Database
+
+## Database
 
 The provided documents outline the fundamental concepts of database design,
  focusing on the Entity-Relationship (ER) Mo
 
-1. Database Design Process
+## Database Design Process
 Database design is the systematic process of creating a structure that efficiently 
 stores data while ensuring data integrity, consistency, and minimal redundancy. The process typically follows five stages:
 
